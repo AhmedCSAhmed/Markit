@@ -1,1 +1,3 @@
 # Markit
+
+This project is an AI-driven growth platform that analyzes a user's website and social media presence, identifies their strongest value propositions, and automatically generates strategic content across major social channels. The system uses autonomous agents to perform analysis, create reports, and assist with content planning and distribution. The design organizes the platform into core components, Accounts, SocialMediaOutlets, Agents, and Reports, that work together to automate marketing workflows. The system operates in the context of digital marketing and leverages AI to streamline content creation and optimization, providing users with a data-driven engine that continuously learns and improves over time.

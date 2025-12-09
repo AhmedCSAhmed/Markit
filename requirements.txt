@@ -1,0 +1,21 @@
+# Web Framework
+Flask
+
+# Database & ORM
+supabase
+SQLAlchemy
+
+# Async Task Processing
+celery
+redis
+
+# Future API Framework (optional)
+fastapi
+uvicorn
+
+# Browser Automation
+playwright
+
+# AI/LLM
+openai
+
